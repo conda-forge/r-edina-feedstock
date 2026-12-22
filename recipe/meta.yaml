@@ -3,7 +3,7 @@
 
 package:
   name: r-edina
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d2a9c4e812862303999fa9112ca68ac79d94c5c8a89860240c77a932b3b7a729
 
 build:
-  number: 0
+  number: 1
 
   rpaths:
     - lib/R/lib/
